@@ -1,0 +1,6 @@
+{
+  "name": "Rei do Submundo",
+  "description": "Jogo de estratégia e simulação tática ambientado em um Rio de Janeiro fictício. Comande facções, domine territórios e gerencie Caixa, Respeito e Calor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
