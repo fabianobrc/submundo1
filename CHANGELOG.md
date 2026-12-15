@@ -4,11 +4,9 @@
 - Remoção do conflito de dependência do `esbuild` no `package.json`, adição de `react-is` e remoção de dependências não utilizadas no código (`@google/genai`, `express`, `dotenv`).
 - Ativação de `"strict": true` em `tsconfig.json` sem uso de `any` ou `@ts-ignore`.
 - Atualização de `vite.config.ts` substituindo `__dirname` por `import.meta.dirname`.
-- Adição de `.aistudio/` ao `.gitignore`.
 - Conversão das ilustrações de `src/assets/images/` para WebP e adição de `loading="lazy"` nos retratos fora da tela inicial.
 
-## Fase 1 — Arquitetura, Determinismo e Testes
-- Modularização de `src/utils/gameEngine.ts` em módulos coesos em `src/engine/` (`rng.ts`, `helpers.ts`, `fim-de-jogo.ts`, `economia.ts`, `financas.ts`, `politica.ts`, `ia-rivais.ts`, `espionagem.ts`, `combate.ts`, `eventos.ts`, `save.ts`, `turnos.ts`, `meta.ts`, `index.ts`).
+## Fase 1 — Arquitetura, Determinismo e Testes`helpers.ts`, `fim-de-jogo.ts`, `economia.ts`, `financas.ts`, `politica.ts`, `ia-rivais.ts`, `espionagem.ts`, `combate.ts`, `eventos.ts`, `save.ts`, `turnos.ts`, `meta.ts`, `index.ts`).
 - Decomposição de `advanceWeek` em passos puros nomeados e eliminação de efeitos colaterais em `evaluateEndConditions`, com `<React.StrictMode>` ativado em `src/main.tsx`.
 - Substituição de `Math.random()` por `SeededRng` (Mulberry32) persistido em `rngState` e exibição da `Seed` na tela de fim de jogo.
 - Migração de saves legados para a chave **v9** (`rei_do_submundo_save_v9_engine`) via `migrateGameState`.
